@@ -1,0 +1,40 @@
+# Nmap 7.98 scan initiated Tue Oct 14 08:50:31 2025 as: nmap -sS -oN scan_results.txt 192.168.18.54/24
+Nmap scan report for 192.168.18.1
+Host is up (0.0045s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT     STATE    SERVICE
+22/tcp   filtered ssh
+23/tcp   open     telnet
+53/tcp   open     domain
+80/tcp   open     http
+8022/tcp filtered oa-system
+MAC Address: 5C:64:7A:1D:A1:8A (Huawei Technologies)
+
+Nmap scan report for 192.168.18.11
+Host is up (0.062s latency).
+All 1000 scanned ports on 192.168.18.11 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 20:47:DA:05:3E:C1 (Xiaomi Communications)
+
+Nmap scan report for 192.168.18.15
+Host is up (0.0084s latency).
+All 1000 scanned ports on 192.168.18.15 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 0E:4F:7D:52:91:E6 (Unknown)
+
+Nmap scan report for 192.168.18.154
+Host is up (0.025s latency).
+All 1000 scanned ports on 192.168.18.154 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 7A:2C:14:25:8A:7F (Unknown)
+
+Nmap scan report for 192.168.18.54
+Host is up (0.000071s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+5357/tcp open  wsdapi
+
+# Nmap done at Tue Oct 14 08:51:00 2025 -- 256 IP addresses (5 hosts up) scanned in 29.75 seconds
